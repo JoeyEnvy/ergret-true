@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ergret true | FAQ</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        header, footer {
+            background-color: #ff6347;
+            width: 100%;
+            text-align: center;
+            padding: 1rem;
+        }
+        header h1, footer p {
+            color: white;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+        }
+        nav a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+        .content {
+            padding: 2rem;
+            width: 100%;
+            max-width: 768px;
+        }
+        .faq {
+            border-bottom: 1px solid #ddd;
+            padding: 1rem 0;
+        }
+        .faq h3 {
+            margin: 0;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .faq p {
+            display: none;
+            margin: 1rem 0 0;
+        }
+        .faq.active p {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Frequently Asked Questions</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="#">FAQ</a>
+        </nav>
+    </header>
+    <main class="content">
+        <div class="faq">
+            <h3>What are your opening hours? <i class="fas fa-chevron-down"></i></h3>
+            <p>We are open from 11 AM to 11 PM every day.</p>
+        </div>
+        <div class="faq">
+            <h3>Do you offer vegetarian options? <i class="fas fa-chevron-down"></i></h3>
+            <p>Yes, we have a variety of vegetarian dishes available on our menu.</p>
+        </div>
+        <div class="faq">
+            <h3>Can I make a reservation online? <i class="fas fa-chevron-down"></i></h3>
+            <p>Yes, please visit our booking page to make a reservation online.</p>
+        </div>
+        <div class="faq">
+            <h3>Do you offer delivery services? <i class="fas fa-chevron-down"></i></h3>
+            <p>Yes, we offer delivery services through our online ordering platform.</p>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2023 ergret true</p>
+    </footer>
+    <script>
+        document.querySelectorAll('.faq h3').forEach(faqTitle => {
+            faqTitle.addEventListener('click', () => {
+                const faq = faqTitle.parentElement;
+                faq.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>
